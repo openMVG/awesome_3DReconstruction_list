@@ -132,6 +132,8 @@
 <a name="papers-sfm"></a>
 ## SfM papers
 
+[Structure-from-Motion from Classical Geometry to Feed-Forward Reconstruction: A Review from the Photogrammetric Perspective](https://github.com/GDAOSU/awesome-sfm), D. Huang and R. Qin, Geo-spatial Information Science (in press).
+
 <a name="papers-sfm-incremental"></a>
 ### Incremental SfM
 [Photo Tourism: Exploring Photo Collections in 3D](http://phototour.cs.washington.edu/Photo_Tourism.pdf). N. Snavely, S. M. Seitz, and R. Szeliski.  SIGGRAPH 2006.
